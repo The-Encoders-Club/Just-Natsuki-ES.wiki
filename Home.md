@@ -1,4 +1,4 @@
-#Bienvenido a la Wiki de Just Natsuki#
+## Bienvenido a la Wiki de Just Natsuki
 
 Bienvenido a la wiki sobre **Just Natsuki**, el mod de Doki Doki Literature Club! que te permite pasar una eternidad jugando, leyendo manga y conversando con Natsuki >-<.
 
